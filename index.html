@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sensation Stream - Watch Video</title>
+    <script type="text/javascript">
+        var _Hasync= _Hasync|| [];
+        _Hasync.push(['Histats.start', '1,4987381,4,0,0,0,00010000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function() {
+            var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+            hs.src = ('//s10.histats.com/js15_as.js');
+            (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+        })();
+    </script>
+    <style>
+        :root {
+            --bg-dark: #000000;
+            --accent-blue: #0084ff;
+            --card-white: #ffffff;
+            --btn-dark: #1c1c1e;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        
+        /* Langsung set ke flex-start agar konten muncul dari atas */
+        body { background-color: var(--bg-dark); color: #fff; min-height: 100vh; display: flex; justify-content: center; align-items: flex-start; overflow-x: hidden; }
+
+        /* --- VIDEO INTERFACE --- */
+        #main-content {
+            display: flex; /* Diubah dari none ke flex */
+            flex-direction: column;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            animation: fadeIn 0.6s ease;
+        }
+
+        header { width: 100%; padding: 15px 0; border-bottom: 1px solid #222; margin-bottom: 20px; }
+        .logo { font-size: 24px; font-weight: 800; color: #fff; }
+        .logo span { color: var(--accent-blue); }
+
+        .ad-box {
+            width: 100%;
+            margin: 15px 0;
+            display: flex; justify-content: center; align-items: center;
+            background: #111; border-radius: 12px; overflow: hidden;
+        }
+
+        .video-box {
+            width: 100%;
+            background: #000;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid #222;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        video { width: 100%; aspect-ratio: 16/9; display: block; }
+
+        .video-title { 
+            font-size: 20px; 
+            font-weight: 600; 
+            margin: 20px 0; 
+            line-height: 1.4;
+            color: #f1f1f1; 
+        }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+        @media (max-width: 600px) {
+            .video-title { font-size: 17px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="main-content">
+        <header>
+            <div class="logo">SENSATION<span>STREAM</span></div>
+        </header>
+
+        <div class="ad-box">
+            <center>
+                <script type="text/javascript">
+                    atOptions = { 'key' : '9124bcf4564df4faf6ef707be6401549', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} };
+                </script>
+                <script type="text/javascript" src="https://vowsavageskim.com/9124bcf4564df4faf6ef707be6401549/invoke.js"></script>
+            </center>
+        </div>
+
+        <div class="video-box">
+            <video id="vPlayer" controls autoplay muted>
+                <source src="https://cdn.videy.co/7TedMZ6x1.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <h1 class="video-title">Mom was really struggling, so she called a repairman😂😱</h1>
+
+        <div class="ad-box" style="min-height: 250px; background: transparent;">
+            <center>
+                <script type="text/javascript">
+                    atOptions = { 'key' : '5b4daa7833ac46e4889ab941dfdf3807', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };
+                </script>
+                <script type="text/javascript" src="https://vowsavageskim.com/5b4daa7833ac46e4889ab941dfdf3807/invoke.js"></script>
+            </center>
+        </div>
+    </div>
+
+    <noscript><a href="/" target="_blank"><img src="//sstatic1.histats.com/0.gif?4987381&101" alt="hits" border="0"></a></noscript>
+
+</body>
+</html>
